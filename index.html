@@ -20,6 +20,7 @@
         <button class="nav-item" data-view="industry"><span>⌕</span> 산업별 상세 분석</button>
         <button class="nav-item" data-view="effects"><span>↗</span> 산업 간 파급효과</button>
         <button class="nav-item" data-view="simulator"><span>◈</span> 수요충격 시뮬레이터</button>
+        <button class="nav-item" data-view="research"><span>◎</span> 연구 분석</button>
         <button class="nav-item" data-view="data"><span>▤</span> 데이터 탐색</button>
         <a class="nav-item" href="excel-explorer.html" style="text-decoration:none"><span>▧</span> 원본 엑셀 탐색</a>
       </nav>
@@ -59,7 +60,11 @@
           </div>
           <div class="section-label lower-label">분석 도구</div><div class="tool-grid"><button data-jump="industry"><b>산업별 상세 분석</b><small>국산·수입 중간재 구조 확인</small><span>↗</span></button><button data-jump="effects"><b>산업 간 파급효과</b><small>유발계수 순위 비교</small><span>↗</span></button><button data-jump="simulator"><b>수요충격 시뮬레이터</b><small>최종수요 변화의 영향 계산</small><span>↗</span></button></div><article class="panel insight-panel"><div class="insight-icon">i</div><div><b>이 대시보드에서 확인할 수 있는 것</b><p>수입 중간재 의존도가 높은 산업은 해외 공급망 변화에 더 민감할 수 있습니다. 반면 생산유발계수가 높은 산업은 최종수요 변화가 다른 산업으로 전달되는 파급효과가 상대적으로 큽니다. 두 지표를 함께 비교해 산업별 특성을 살펴보세요.</p></div></article>
         </section>
-        <section class="view" id="view-industry">
+        <section class="view" id="view-research">
+<article class="panel research-panel"><span class="eyebrow">RESEARCH 01 · INDUSTRY COMPARISON</span><h2>산업별 비교 분석</h2><p class="panel-sub">동일 분류에서 최대 5개 산업을 선택하세요.</p><div class="toolbar"><label>산업 검색<input id="r-search" type="search" placeholder="산업명 또는 코드"></label><label>산업 선택<select id="r-select"></select></label><button id="r-add" class="research-btn">산업 추가</button></div><div id="r-chosen" class="research-actions"></div><div id="r-compare"></div><div class="research-actions"><button id="r-csv" class="research-btn">비교 결과 CSV</button><button id="r-compare-save" class="research-btn">비교 그래프 SVG</button></div></article>
+<article class="panel research-panel"><span class="eyebrow">RESEARCH 02 · CORRELATION</span><h2>수입 중간재 투입률과 생산유발계수</h2><p class="panel-sub">전체 산업의 단순평균을 기준으로 구분합니다. 점에 마우스를 올리면 산업명과 수치를 확인할 수 있습니다.</p><div id="r-stats"></div><div id="r-scatter"></div><div id="r-quadrants"></div><div class="research-actions"><button id="r-all-csv" class="research-btn">전체 산업 CSV</button><button id="r-scatter-save" class="research-btn">산점도 SVG</button></div><p class="panel-sub">피어슨 상관계수는 선형 연관성을 나타내며 인과관계를 증명하지 않습니다. 수입 중간재 투입률은 총산출액 대비 직접 수입 중간재 투입액입니다.</p></article>
+<article class="panel research-panel"><span class="eyebrow">RESEARCH 03 · DEMAND SHOCK</span><h2>동일 최종수요 충격 비교</h2><p class="panel-sub">위에서 선택한 산업 각각에 독립적으로 동일한 국내 생산물 최종수요 증가를 가정합니다.</p><div class="toolbar"><label>산업별 최종수요 증가액 (억원)<input id="r-amount" type="number" min="0" max="1000000000000" value="10000" step="any"></label><button id="r-trillion" class="research-btn">1조 원 설정</button></div><div id="r-shock"></div><div class="research-actions"><button id="r-shock-csv" class="research-btn">시뮬레이션 CSV</button><button id="r-shock-save" class="research-btn">시뮬레이션 그래프 SVG</button></div><p class="panel-sub">공표 유발계수 × 최종수요 증가액. 고정 투입구조를 가정한 정태적 추정이며 실제 미래 예측이 아닙니다.</p></article></section>
+<section class="view" id="view-industry">
           <article class="panel selector-panel">
             <div><span class="eyebrow">INDUSTRY PROFILE</span><h2>분석할 산업을 선택하세요</h2><p class="panel-sub">산업명 또는 분류 코드를 검색할 수 있습니다.</p></div>
             <div class="search-wrap"><span>⌕</span><input id="industry-search" type="search" placeholder="예: 반도체, 자동차, 261" autocomplete="off"><select id="industry-select" aria-label="산업 선택"></select></div>
@@ -100,5 +105,6 @@
     </main>
   </div>
   <script src="app.js"></script>
+  <script src="research.js"></script>
 </body>
 </html>
