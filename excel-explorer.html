@@ -9,25 +9,25 @@
 </head>
 <body>
   <header class="topbar">
-    <a class="brand" href="index.html"><span class="brand-mark">IO</span><span><b>INDUSTRY</b><small>SUPPLY CHAIN LAB</small></span></a>
+    <a class="brand" href="index.html"><span class="brand-mark">IO</span><span><b>INDUSTRY</b><small>EMPLOYMENT LAB</small></span></a>
     <a class="back-link" href="index.html">← 산업 분석 대시보드</a>
   </header>
   <main class="container">
     <section class="intro">
-      <div class="eyebrow">SOURCE DATA EXPLORER · 2023</div>
+      <div class="eyebrow">SOURCE DATA EXPLORER · 2024</div>
       <h1>원본 산업연관표 탐색</h1>
-      <p>한국은행 2023년 산업연관표 원본 Excel 파일을 불러와 분류별 파일, 시트, 산업 항목을 검색하고 확인합니다.</p>
+      <p>한국은행 2024년 산업연관표 원본 Excel 파일을 불러와 분류별 파일, 시트, 산업 항목을 검색하고 확인합니다.</p>
     </section>
     <section class="panel loader-panel">
       <div class="panel-title"><div><span class="eyebrow">STEP 01</span><h2>엑셀 자료 불러오기</h2></div><span class="step-tag">원본 Excel</span></div>
       <div class="controls">
         <label>산업 분류 파일
           <select id="workbook-select">
-            <option value="data/io-2023-large.xlsx">통합대분류 (33부문)</option>
-            <option value="data/io-2023-medium.xlsx">통합중분류 (83부문)</option>
-            <option value="data/io-2023-small.xlsx">통합소분류 (165부문)</option>
-            <option value="data/io-2023-basic.xlsx">기본부문 (380부문)</option>
-          </select>
+            <option value="data/io-2024-large.xlsx">통합대분류 (33부문)</option>
+            <option value="data/io-2024-medium.xlsx">통합중분류 (83부문)</option>
+            <option value="data/io-2024-small.xlsx">통합소분류 (165부문)</option>
+            <option value="data/io-2024-basic.xlsx">기본부문 (380부문)</option>
+          <option value="data/labor-2024-large-coeff.xlsx">고용표 대분류 · 계수 및 유발인원</option><option value="data/labor-2024-large-counts.xlsx">고용표 대분류 · 취업자수</option><option value="data/labor-2024-medium-coeff.xlsx">고용표 중분류 · 계수 및 유발인원</option><option value="data/labor-2024-medium-counts.xlsx">고용표 중분류 · 취업자수</option><option value="data/labor-2024-small-coeff.xlsx">고용표 소분류 · 계수 및 유발인원</option><option value="data/labor-2024-small-counts.xlsx">고용표 소분류 · 취업자수</option></select>
         </label>
         <button id="load-workbook" class="primary">선택한 엑셀 불러오기</button>
       </div>

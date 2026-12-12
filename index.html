@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f5f7fa">
-  <title>산업 공급망 인사이트 | 2023 산업연관분석</title>
+  <title>산업·일자리 인사이트 | 2024 산업연관분석</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -12,7 +12,7 @@
     <aside class="sidebar">
       <a class="brand" href="#overview" aria-label="홈">
         <span class="brand-mark">IO</span>
-        <span><b>INDUSTRY</b><small>SUPPLY CHAIN LAB</small></span>
+        <span><b>INDUSTRY</b><small>EMPLOYMENT LAB</small></span>
       </a>
       <div class="side-caption">ANALYSIS</div>
       <nav class="nav-list" aria-label="주요 메뉴">
@@ -20,22 +20,22 @@
         <button class="nav-item" data-view="industry"><span>⌕</span> 산업별 상세 분석</button>
         <button class="nav-item" data-view="effects"><span>↗</span> 산업 간 파급효과</button>
         <button class="nav-item" data-view="simulator"><span>◈</span> 수요충격 시뮬레이터</button>
-        <button class="nav-item" data-view="research"><span>◎</span> 연구 분석</button>
+        <button class="nav-item" data-view="employment"><span>◎</span> 일자리 창출 분석</button><button class="nav-item" data-view="research"><span>◎</span> 연구 분석</button>
         <button class="nav-item" data-view="data"><span>▤</span> 데이터 탐색</button>
         <a class="nav-item" href="excel-explorer.html" style="text-decoration:none"><span>▧</span> 원본 엑셀 탐색</a>
       </nav>
       <div class="sidebar-bottom">
-        <div class="data-status"><i></i><span>2023년 산업연관표 연결됨</span></div>
+        <div class="data-status"><i></i><span>2024년 산업연관표 연결됨</span></div>
         <small>한국은행 · 생산자가격 기준</small>
       </div>
     </aside>
     <main class="main-content">
       <header class="topbar">
         <div class="crumb">대한민국 산업연관분석 <span>/</span> <b id="crumb-current">산업구조 대시보드</b></div>
-        <div class="top-meta"><span class="year-pill">2023 · 연장표</span><a class="source-link" href="excel-explorer.html">원본 자료 ↗</a></div>
+        <div class="top-meta"><span class="year-pill">2024 · 연장표</span><a class="source-link" href="excel-explorer.html">원본 자료 ↗</a></div>
       </header>
       <section class="page-heading">
-        <div><div class="eyebrow">KOREA INDUSTRY NETWORK · 2023</div><h1 id="page-title">산업구조 대시보드</h1><p id="page-desc">산업별 생산·부가가치·수입 구조를 한눈에 살펴봅니다.</p></div>
+        <div><div class="eyebrow">KOREA INDUSTRY NETWORK · 2024</div><h1 id="page-title">산업구조 대시보드</h1><p id="page-desc">산업별 생산·부가가치·수입 구조를 한눈에 살펴봅니다.</p></div>
         <label class="level-control">산업 분류
           <select id="level-select">
             <option value="대분류">대분류</option><option value="중분류">중분류</option><option value="소분류">소분류</option><option value="기본부문">기본부문</option>
@@ -58,9 +58,9 @@
               <div id="top-production" class="bar-list"></div>
             </article>
           </div>
-          <div class="section-label lower-label">분석 도구</div><div class="tool-grid"><button data-jump="industry"><b>산업별 상세 분석</b><small>국산·수입 중간재 구조 확인</small><span>↗</span></button><button data-jump="effects"><b>산업 간 파급효과</b><small>유발계수 순위 비교</small><span>↗</span></button><button data-jump="simulator"><b>수요충격 시뮬레이터</b><small>최종수요 변화의 영향 계산</small><span>↗</span></button></div><article class="panel insight-panel"><div class="insight-icon">i</div><div><b>이 대시보드에서 확인할 수 있는 것</b><p>수입 중간재 의존도가 높은 산업은 해외 공급망 변화에 더 민감할 수 있습니다. 반면 생산유발계수가 높은 산업은 최종수요 변화가 다른 산업으로 전달되는 파급효과가 상대적으로 큽니다. 두 지표를 함께 비교해 산업별 특성을 살펴보세요.</p></div></article>
+          <div class="section-label lower-label">분석 도구</div><div class="tool-grid"><button data-jump="industry"><b>산업별 상세 분석</b><small>국산·수입 중간재 구조 확인</small><span>↗</span></button><button data-jump="effects"><b>산업 간 파급효과</b><small>유발계수 순위 비교</small><span>↗</span></button><button data-jump="employment"><b>일자리 창출 분석</b><small>취업·고용유발효과 비교</small><span>↗</span></button><button data-jump="simulator"><b>수요충격 시뮬레이터</b><small>최종수요 변화의 영향 계산</small><span>↗</span></button></div><article class="panel insight-panel"><div class="insight-icon">i</div><div><b>이 대시보드에서 확인할 수 있는 것</b><p>수입 중간재 의존도가 높은 산업은 해외 공급망 변화에 더 민감할 수 있습니다. 반면 생산유발계수가 높은 산업은 최종수요 변화가 다른 산업으로 전달되는 파급효과가 상대적으로 큽니다. 두 지표를 함께 비교해 산업별 특성을 살펴보세요.</p></div></article>
         </section>
-        <section class="view" id="view-research">
+        <section class="view" id="view-employment"><article class="panel"><h2>경제·일자리 유발 시뮬레이터</h2><p class="panel-sub">한국은행 고용표 상품 기준 · 전업환산 · 명/10억원. 실제 신규 채용 예측이 아닙니다.</p><div class="toolbar"><label>상품<select id="job-sector"></select></label><label>국산 최종수요 증가 (억원)<input id="job-amount" type="number" min="0" value="1000"></label><label>순위 지표<select id="job-metric"><option value="employmentMultiplier">취업유발계수</option><option value="employeeMultiplier">고용유발계수</option></select></label><button id="job-csv" class="research-btn">CSV 다운로드</button></div></article><div id="employment-body"></div></section><section class="view" id="view-research">
 <article class="panel research-panel"><span class="eyebrow">RESEARCH 01 · INDUSTRY COMPARISON</span><h2>산업별 비교 분석</h2><p class="panel-sub">동일 분류에서 최대 5개 산업을 선택하세요.</p><div class="toolbar"><label>산업 검색<input id="r-search" type="search" placeholder="산업명 또는 코드"></label><label>산업 선택<select id="r-select"></select></label><button id="r-add" class="research-btn">산업 추가</button></div><div id="r-chosen" class="research-actions"></div><div id="r-compare"></div><div class="research-actions"><button id="r-csv" class="research-btn">비교 결과 CSV</button><button id="r-compare-save" class="research-btn">비교 그래프 SVG</button></div></article>
 <article class="panel research-panel"><span class="eyebrow">RESEARCH 02 · CORRELATION</span><h2>수입 중간재 투입률과 생산유발계수</h2><p class="panel-sub">전체 산업의 단순평균을 기준으로 구분합니다. 점에 마우스를 올리면 산업명과 수치를 확인할 수 있습니다.</p><div id="r-stats"></div><div id="r-scatter"></div><div id="r-quadrants"></div><div class="research-actions"><button id="r-all-csv" class="research-btn">전체 산업 CSV</button><button id="r-scatter-save" class="research-btn">산점도 SVG</button></div><p class="panel-sub">피어슨 상관계수는 선형 연관성을 나타내며 인과관계를 증명하지 않습니다. 수입 중간재 투입률은 총산출액 대비 직접 수입 중간재 투입액입니다.</p></article>
 <article class="panel research-panel"><span class="eyebrow">RESEARCH 03 · DEMAND SHOCK</span><h2>동일 최종수요 충격 비교</h2><p class="panel-sub">위에서 선택한 산업 각각에 독립적으로 동일한 국내 생산물 최종수요 증가를 가정합니다.</p><div class="toolbar"><label>산업별 최종수요 증가액 (억원)<input id="r-amount" type="number" min="0" max="1000000000000" value="10000" step="any"></label><button id="r-trillion" class="research-btn">1조 원 설정</button></div><div id="r-shock"></div><div class="research-actions"><button id="r-shock-csv" class="research-btn">시뮬레이션 CSV</button><button id="r-shock-save" class="research-btn">시뮬레이션 그래프 SVG</button></div><p class="panel-sub">공표 유발계수 × 최종수요 증가액. 고정 투입구조를 가정한 정태적 추정이며 실제 미래 예측이 아닙니다.</p></article></section>
@@ -87,7 +87,7 @@
               <label class="field-label" for="shock-amount">최종수요 증가액 <small>(억원)</small></label><div class="amount-input"><input id="shock-amount" type="number" min="1" max="1000000" value="100" step="10"><span>억원</span></div>
               <div class="quick-values"><button data-amount="50">50억</button><button data-amount="100">100억</button><button data-amount="500">500억</button><button data-amount="1000">1,000억</button></div>
               <button id="run-simulation" class="primary-btn">파급효과 계산하기 <span>→</span></button>
-              <p class="tiny-note">2023년 산업연관표에 공표된 생산·부가가치·수입 유발계수를 사용합니다. 가격·기술구조가 일정하다는 산업연관분석의 가정에 따른 정태적 시뮬레이션입니다.</p>
+              <p class="tiny-note">2024년 산업연관표에 공표된 생산·부가가치·수입 유발계수를 사용합니다. 가격·기술구조가 일정하다는 산업연관분석의 가정에 따른 정태적 시뮬레이션입니다.</p>
             </article>
             <div class="sim-results" id="simulation-results"></div>
           </div>
@@ -101,10 +101,10 @@
           </article>
         </section>
       </div>
-      <footer class="footer"><span>DATA SOURCE · 한국은행 2023년 산업연관표(연장표)</span><span>분석 기준: 생산자가격 · 단위: 백만원 원자료 / 억원 시뮬레이션</span></footer>
+      <footer class="footer"><span>DATA SOURCE · 한국은행 2024년 산업연관표(연장표)</span><span>분석 기준: 생산자가격 · 단위: 백만원 원자료 / 억원 시뮬레이션</span></footer>
     </main>
   </div>
   <script src="app.js"></script>
-  <script src="research.js"></script>
+  <script src="research.js"></script><script src="employment.js"></script>
 </body>
 </html>
